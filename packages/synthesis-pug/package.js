@@ -17,7 +17,7 @@ Package.onUse((api) => {
 Package.onTest((api) => {
   api.use('ecmascript');
   api.use('tinytest');
-  api.use('mwc:synthesis-pug');
+  api.use('cctech:synthesis-pug');
   api.mainModule('synthesis-pug-tests.js');
 });
 
@@ -25,7 +25,7 @@ Package.onTest((api) => {
 Package.registerBuildPlugin({
   name: 'synthesis-pug',
   use: [
-    'mwc:synthesis-compiler@1.3.11',
+    'cctech:synthesis-compiler@1.3.11',
     'caching-html-compiler@1.0.7',
     'ecmascript@0.4.1',
   ],

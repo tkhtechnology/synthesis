@@ -1,5 +1,5 @@
 Package.describe({
-  name: 'mwc:synthesis-compiler',
+  name: 'cctech:synthesis-compiler',
   version: '1.3.11',
   summary: 'Synthesis is meteor + polymer',
   git: 'https://github.com/meteorwebcomponents/synthesis',
@@ -9,8 +9,8 @@ Package.describe({
 Package.onUse((api) => {
   api.versionsFrom('1.3');
   api.use('ecmascript');
-  api.use('babel-compiler');
-  api.use('caching-compiler@1.1.9');
+  api.use('babel-compiler@7.11.3');
+  api.use('caching-compiler@2.0.0');
   api.mainModule('synthesis-compiler.js', 'server');
 });
 

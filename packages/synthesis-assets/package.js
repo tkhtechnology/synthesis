@@ -1,5 +1,5 @@
 Package.describe({
-  name: 'mwc:synthesis-assets',
+  name: 'cctech:synthesis-assets',
   version: '0.1.5',
   summary: 'assets handling for synthesis',
   git: 'https://github.com/meteorwebcomponents/synthesis',
@@ -15,7 +15,7 @@ Package.onUse((api) => {
 Package.registerBuildPlugin({
   name: 'synthesis-assets',
   use: [
-    'caching-html-compiler@1.0.7',
+    'caching-html-compiler@2.0.0',
     'ecmascript@0.4.1',
   ],
   sources: [

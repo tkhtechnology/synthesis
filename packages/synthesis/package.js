@@ -1,5 +1,5 @@
 Package.describe({
-  name: 'mwc:synthesis',
+  name: 'cctech:synthesis',
   version: '1.3.12',
   summary: 'Synthesis is meteor + polymer',
   git: 'https://github.com/meteorwebcomponents/synthesis',
@@ -17,7 +17,7 @@ Package.onUse((api) => {
 Package.onTest((api) => {
   api.use('ecmascript');
   api.use('tinytest');
-  api.use('mwc:synthesis');
+  api.use('cctech:synthesis');
   api.mainModule('synthesis-tests.js');
 });
 
@@ -25,8 +25,8 @@ Package.onTest((api) => {
 Package.registerBuildPlugin({
   name: 'synthesis',
   use: [
-    'mwc:synthesis-compiler@1.3.11',
-    'caching-html-compiler@1.0.7',
+    'cctech:synthesis-compiler',
+    'caching-html-compiler@2.0.0',
     'ecmascript@0.4.1',
   ],
   sources: [

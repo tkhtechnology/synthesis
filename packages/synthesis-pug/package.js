@@ -1,8 +1,8 @@
 Package.describe({
-  name: 'mwc:synthesis-pug',
-  version: '1.3.11',
+  name: 'cctech:synthesis-pug',
+  version: '1.3.11-dev.1',
   summary: 'Synthesis is meteor + polymer',
-  git: 'https://github.com/meteorwebcomponents/synthesis',
+  git: 'https://github.com/tkhtechnology/synthesis',
   documentation: 'README.md',
 });
 
@@ -25,8 +25,8 @@ Package.onTest((api) => {
 Package.registerBuildPlugin({
   name: 'synthesis-pug',
   use: [
-    'cctech:synthesis-compiler@1.3.11',
-    'caching-html-compiler@1.0.7',
+    'cctech:synthesis-compiler@1.3.13-dev.1',
+    'caching-html-compiler@2.0.0',
     'ecmascript@0.4.1',
   ],
   sources: [

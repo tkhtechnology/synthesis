@@ -1,4 +1,4 @@
-import { parseHtml, handleTags } from 'meteor/mwc:synthesis-compiler';
+import { parseHtml, handleTags } from 'meteor/cctech:synthesis-compiler';
 import { CachingHtmlCompiler } from 'meteor/caching-html-compiler';
 import pug from 'pug';
 

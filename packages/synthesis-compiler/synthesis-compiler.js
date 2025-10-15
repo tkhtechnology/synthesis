@@ -199,7 +199,7 @@ class DissectHtml {
     // const buildFile = this.sourceName === 'imports/ui/build.html';
     // return (!external && !buildFile) ? Babel.compile(js, babelOptions).code : js;
     try {
-      return !external ? Babel.compile(js, babelOptions).code: js; 
+      return !external ? Babel.compile(js, babelOptions).code: js;
     }
     catch (err) {
       console.error(`Error in ${this.sourceName}`);

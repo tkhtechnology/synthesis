@@ -1,6 +1,6 @@
 Package.describe({
   name: 'cctech:synthesis-compiler',
-  version: '1.3.13-dev.1',
+  version: '1.3.13',
   summary: 'Synthesis is meteor + polymer',
   git: 'https://github.com/tkhtechnology/synthesis',
   documentation: 'README.md',

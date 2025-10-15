@@ -1,6 +1,6 @@
 Package.describe({
   name: 'cctech:synthesis-assets',
-  version: '0.1.6-dev.1',
+  version: '0.1.6',
   summary: 'assets handling for synthesis',
   git: 'https://github.com/tkhtechnology/synthesis',
   documentation: 'README.md',

@@ -1,6 +1,6 @@
 Package.describe({
   name: 'cctech:synthesis',
-  version: '1.3.17-dev.1',
+  version: '1.3.17',
   summary: 'Synthesis is meteor + polymer',
   git: 'https://github.com/tkhtechnology/synthesis',
   documentation: 'README.md',
@@ -25,7 +25,7 @@ Package.onTest((api) => {
 Package.registerBuildPlugin({
   name: 'synthesis',
   use: [
-    'cctech:synthesis-compiler@1.3.13-dev.1',
+    'cctech:synthesis-compiler@1.3.13',
     'caching-html-compiler@2.0.0',
     'ecmascript@0.4.1',
   ],
